@@ -6,5 +6,4 @@ int main(){
 	}
 	if (n<=0) { printf("%d khong phai la so duong", n);
 	}
-	return 0;
 }
