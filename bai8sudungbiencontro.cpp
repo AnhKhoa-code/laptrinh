@@ -8,7 +8,7 @@ int demTH(char *s) {
 }
 int main() {
     char s[100];
-    printf("Nhap chuoi: ");
+    printf("nhap chuoi: ");
     fgets(s, sizeof(s), stdin);
     for (char *p = s; *p; p++)
         if (*p == '\n') {
